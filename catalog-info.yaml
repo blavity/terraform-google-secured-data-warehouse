@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: terraform-google-secured-data-warehouse
+  description: "Deploys a secured BigQuery data warehouse"
+  annotations:
+    github.com/project-slug: blavity/terraform-google-secured-data-warehouse
+spec:
+  type: infra
+  lifecycle: production
+  owner: engineering
